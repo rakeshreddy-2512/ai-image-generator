@@ -1,0 +1,19 @@
+{
+  "name": "ai-image-generator-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack AI image generator platform with React, Tailwind CSS, Node.js, Express, and AI image APIs.",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
